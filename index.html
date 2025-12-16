@@ -1,102 +1,10 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<title>Skintific - Digital Marketing</title>
-
-<style>
-    body {
-        margin: 0;
-        font-family: 'Segoe UI', sans-serif;
-        background-color: #fdf6f0;
-        color: #444;
-    }
-
-    header {
-        background-color: #f4c2c2;
-        padding: 20px;
-        text-align: center;
-        color: #5a3e3e;
-    }
-
-    nav {
-        background-color: #ffe5ec;
-        padding: 10px;
-        text-align: center;
-    }
-
-    nav a {
-        margin: 0 15px;
-        text-decoration: none;
-        color: #5a3e3e;
-        font-weight: bold;
-    }
-
-    section {
-        padding: 40px;
-        display: none;
-    }
-
-    section.active {
-        display: block;
-    }
-
-    .card {
-        background-color: #ffffff;
-        padding: 25px;
-        border-radius: 15px;
-        max-width: 900px;
-        margin: auto;
-        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
-    }
-
-    h2 {
-        color: #d36c6c;
-    }
-
-    .produk {
-        display: flex;
-        gap: 20px;
-        margin-top: 20px;
-    }
-
-    .produk-item {
-        background-color: #fff1f1;
-        padding: 20px;
-        border-radius: 15px;
-        width: 30%;
-        text-align: center;
-    }
-
-    button {
-        background-color: #f4c2c2;
-        border: none;
-        padding: 10px 20px;
-        border-radius: 20px;
-        cursor: pointer;
-        font-weight: bold;
-        color: #5a3e3e;
-        margin-top: 10px;
-    }
-
-    input {
-        width: 100%;
-        padding: 10px;
-        margin: 10px 0;
-        border-radius: 10px;
-        border: 1px solid #ddd;
-    }
-
-    footer {
-        background-color: #ffe5ec;
-        text-align: center;
-        padding: 15px;
-        color: #5a3e3e;
-        margin-top: 40px;
-    }
-</style>
+    <meta charset="UTF-8">
+    <title>Skintific - Digital Marketing</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
@@ -112,7 +20,7 @@
     <a onclick="logout()">Logout</a>
 </nav>
 
-<!-- 1. LOGIN -->
+<!-- LOGIN -->
 <section id="login" class="active">
     <div class="card">
         <h2>Login Member</h2>
@@ -123,53 +31,51 @@
     </div>
 </section>
 
-<!-- 2. HOME -->
+<!-- HOME -->
 <section id="home">
     <div class="card">
         <h2>Deskripsi Produk</h2>
         <p>
-            Skintific merupakan brand skincare modern dengan teknologi terkini
-            yang berfokus pada kesehatan skin barrier dan hasil yang efektif.
+            Skintific adalah brand skincare modern dengan teknologi terkini
+            untuk menjaga kesehatan kulit dan skin barrier.
         </p>
         <ul>
-            <li>Telah teruji dermatologi</li>
+            <li>Dermatologically tested</li>
             <li>Aman untuk semua jenis kulit</li>
-            <li>Harga terjangkau dengan kualitas premium</li>
+            <li>Kualitas premium dengan harga terjangkau</li>
         </ul>
     </div>
 </section>
 
-<!-- 3. PRODUK -->
+<!-- PRODUK -->
 <section id="produk">
     <div class="card">
         <h2>Jenis & Harga Produk</h2>
         <div class="produk">
             <div class="produk-item">
                 <h3>5X Ceramide Moisturizer</h3>
-                <p>Melembapkan & memperbaiki skin barrier</p>
+                <p>Menjaga skin barrier</p>
                 <strong>Rp 135.000</strong>
             </div>
             <div class="produk-item">
                 <h3>Salicylic Acid Cleanser</h3>
-                <p>Mengurangi jerawat & minyak berlebih</p>
+                <p>Mengurangi jerawat</p>
                 <strong>Rp 120.000</strong>
             </div>
             <div class="produk-item">
                 <h3>Niacinamide Serum</h3>
-                <p>Mencerahkan & meratakan warna kulit</p>
+                <p>Mencerahkan kulit</p>
                 <strong>Rp 150.000</strong>
             </div>
         </div>
     </div>
 </section>
 
-<!-- 4. CTA -->
+<!-- CTA -->
 <section id="cta">
-    <div class="card" style="text-align:center;">
-        <h2>Yuk Rawat Kulitmu Sekarang!</h2>
-        <p>
-            Gunakan Skintific untuk kulit sehat, glowing, dan terawat setiap hari.
-        </p>
+    <div class="card center">
+        <h2>Ayo Beli Sekarang!</h2>
+        <p>Dapatkan kulit sehat dan glowing bersama Skintific.</p>
         <button>Beli Sekarang</button>
     </div>
 </section>
@@ -178,30 +84,6 @@
     © 2025 Skintific | Digital Marketing Plan
 </footer>
 
-<script>
-    function showPage(page) {
-        let sections = document.querySelectorAll("section");
-        sections.forEach(sec => sec.classList.remove("active"));
-        document.getElementById(page).classList.add("active");
-    }
-
-    function login() {
-        let user = document.getElementById("username").value;
-        let pass = document.getElementById("password").value;
-
-        if(user === "admin" && pass === "12345") {
-            document.getElementById("status").innerHTML = "Login berhasil!";
-            showPage("home");
-        } else {
-            document.getElementById("status").innerHTML = "Login gagal!";
-        }
-    }
-
-    function logout() {
-        alert("Anda telah logout");
-        showPage("login");
-    }
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
